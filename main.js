@@ -76,6 +76,13 @@ function move(step) {
 }
 window.addEventListener('hashchange', fromHash);
 window.addEventListener('resize', refreshMask);
+window.addEventListener('beforeprint', () => {
+  setPlaying(false);
+  slides.forEach(section => section.inert = false);
+});
+window.addEventListener('afterprint', () => {
+  slides.forEach((section, i) => section.inert = i !== current);
+});
 document.fonts.ready.then(refreshMask);
 $('#prev').onclick = () => move(-1);
 $('#next').onclick = () => move(1);
