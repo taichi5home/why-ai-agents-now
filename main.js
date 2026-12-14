@@ -156,7 +156,6 @@ function setPlaying(on) {
   else cancelAnimationFrame(timer);
 }
 play.onclick = () => {
-  if (current === last && !playing) go(0);
   setPlaying(!playing);
 };
 document.addEventListener('visibilitychange', () => {
