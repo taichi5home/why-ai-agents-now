@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>未来を、売りに行こう。｜Agent Shift</title>
+  <meta name="theme-color" content="#060e20">
+  <meta name="description" content="なぜ今、AIエージェントなのか。HubSpotで営業をする、私の答え。">
+  <meta property="og:title" content="未来を、売りに行こう。">
+  <meta property="og:description" content="なぜ今、AIエージェントなのか。HubSpotで営業をする、私の答え。">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:image" content="https://taichi5home.github.io/why-ai-agents-now/assets/cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="preload" href="assets/mincho.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+    <symbol id="arrow" viewBox="0 0 32 20"><path d="M1 10h29m-8-8 8 8-8 8"/></symbol>
+    <symbol id="short" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+  </svg>
+  <header>
+    <a href="#cover" class="brand"><img src="assets/mark.svg" alt="" width="40" height="40">Agent Shift</a>
+    <div class="tools">
+      <button id="sound" aria-pressed="false" aria-label="ＢＧＭを切り替える"><span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span lang="en">SOUND OFF</span></button>
+      <button id="fullscreen" hidden aria-label="全画面表示"><svg viewBox="0 0 24 24"><path d="M9 4H4v5M15 4h5v5M4 15v5h5M15 20h5v-5"/></svg></button>
+      <button id="menu" aria-haspopup="dialog" aria-controls="contents">目次<svg viewBox="0 0 26 20"><path d="M1 5h24M1 14h24"/></svg></button>
+    </div>
+  </header>
+  <main id="book">
+    <section id="cover" class="active">
+      <picture>
+        <source media="(max-aspect-ratio: 1/1)" srcset="assets/mobile.webp">
+        <img src="assets/tokyo.webp" alt="光の川が流れる東京の空を、屋上から一人の営業が見上げている。" fetchpriority="high">
+      </picture>
+      <div class="page">
+        <div class="label" lang="en">THE AGE OF AI AGENTS</div>
+        <h1>未来を、<br>売りに行こう<span>。</span></h1>
+        <div class="intro">なぜ今、AIエージェントなのか。<br>HubSpotで営業をする、私の答え。</div>
+        <div class="start"><a class="cta" href="#2">スライドを始める<svg><use href="#arrow"/></svg></a><span><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="8.2"/><path d="M10 5v5l3 2"/></svg>約3分</span></div>
+      </div>
+    </section>
+    <section id="2" data-label="MY FIRST AI" data-title="Bingとの出会い">
+      <img src="assets/1.webp" alt="">
+      <article class="page">
+        <h2>最初は、答えの<em>量</em>に驚いた。<br>次に、<em>短さ</em>に驚いた。</h2>
+        <p>私とAIの出会いは、Bingだった。<br>一行聞くと、画面いっぱいに答えが返ってくる。<br>それが面白くて、何度も質問した。</p>
+        <div class="compression" aria-hidden="true"><div></div><svg><use href="#arrow"/></svg><div></div></div>
+        <p>やがて答えは短くなった。それなのに、<br>欲しかったものは、前よりもちゃんと入っていた。</p>
+      </article>
+    </section>
+    <section id="3" data-label="THE NEW DEFAULT" data-title="次のインフラ">
+      <img src="assets/2.webp" alt="">
+      <article class="page">
+        <h2>インターネットのように、<br>AIも<em>社会の前提</em>になる。</h2>
+        <div class="evolution">
+          <div><b>インターネット</b><span>世界中の情報</span><svg><use href="#arrow"/></svg><span>いま乗る電車の番線</span></div>
+          <div><b>AI</b><span>大量の回答</span><svg><use href="#arrow"/></svg><span>いま取るべき行動</span></div>
+        </div>
+        <p>この変化を見て、私は仕事の考え方を変えた。<br>「どこにAIを使うか」から、<br><em>「最初からAIがいたら、どう働くか」へ。</em></p>
+      </article>
+    </section>
+    <section id="4" class="wide" data-label="WHY NOW" data-title="なぜ、今なのか">
+      <img src="assets/3.webp" alt="">
+      <article class="page">
+        <h2>AIを使うコストが下がり、<br><em>任せられる仕事</em>が長くなった。</h2>
+        <div class="metrics">
+          <div><strong>1/280<small> 未満</small></strong><p>GPT-3.5と同水準の性能を得る推論コスト。<br>2022年11月と2024年10月の比較。</p><a href="https://hai.stanford.edu/ai-index/2025-ai-index-report" target="_blank" rel="noopener">Stanford HAI · AI Index 2025 ↗</a></div>
+          <div><strong><small>約 </small>7<small>か月で </small>2<small>倍</small></strong><p>AIが自力で50％の確率で完了できる課題の長さ。ソフトウェア等の課題を専門家の作業時間で計測。</p><a href="https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/" target="_blank" rel="noopener">METR · 2025年3月発表時の推計 ↗</a></div>
+        </div>
+        <p>半年前に諦めた仕事を、今日、もう一度試す理由がある。</p>
+      </article>
+    </section>
+    <section id="5" data-label="THE DILEMMA" data-title="営業としての葛藤">
+      <img src="assets/4.webp" alt="">
+      <article class="page">
+        <h2>売れば売るほど、<br>自分の首を<em>絞めていないか。</em></h2>
+        <p>「VUCAの時代」なんて、今ではのんびりした響きだ。<br>数学の得意なAIが、指数関数の勢いで隣の席を埋めていく。</p>
+        <p>HubSpotでAIエージェントを売る私自身、<br>AIに詳しくなるほど、虚しくなることがあった。</p>
+        <p class="punch">その先に、人間には何が残る？</p>
+      </article>
+    </section>
+    <section id="6" data-label="THE MISSING HOUR" data-title="効率化の先にあるもの">
+      <img src="assets/5.webp" alt="">
+      <article class="page">
+        <h2>作業が<em>2倍</em>速くなっても、<br>売上が倍になるとは限らない。</h2>
+        <div class="hours"><div><b>これまで</b><span>準備 60分</span></div><div><b>AIと働く</b><span>準備 30分</span><span>残りの30分は？</span></div></div>
+        <p>人の仕事がAIに移るだけなら、世の中に何が増えるのか。<br>だから私は、商談でこう聞きたい。</p>
+        <p class="punch">空いた時間で、誰に会いに行きますか。</p>
+      </article>
+    </section>
+    <section id="7" data-label="THE OPPORTUNITY" data-title="十一人目のお客様">
+      <img src="assets/7.webp" alt="">
+      <article class="page">
+        <h2>売上の表には、<br><em>出会えなかった人</em>がいない。</h2>
+        <div class="people" aria-label="対応できた十人と、返事を待つ十一人目"></div>
+        <p>たとえば、一日十件の相談で手いっぱいのリフォーム会社。<br>夕方、十一人目からメールが届く。</p>
+        <p class="punch">「金曜の母の退院までに、玄関に手すりを」</p>
+        <p>明日、折り返そう。その一通が、朝には埋もれてしまう。</p>
+      </article>
+    </section>
+    <section id="8" class="wide" data-label="WHY AI AGENTS" data-title="チャットとエージェント">
+      <img src="assets/6.webp" alt="">
+      <article class="page">
+        <h2 class="compare-title">質問を待つAIから、<em>仕事を進めるAIへ。</em></h2>
+        <p>十一人目のメールを、埋もれさせない。</p>
+        <div class="compare">
+          <div><h3>チャットに聞く</h3><ol><li>人が未返信のメールに気づく</li><li>「どう返信すればいい？」と入力</li><li>AIが返信案を作成</li></ol><p>気づかなければ、始まらない。</p></div>
+          <div><h3>エージェントに任せる</h3><ol><li>受信をきっかけに、顧客台帳を確認</li><li>「金曜まで」という期限を読み取る</li><li>担当者に朝一番の折り返しを登録</li></ol><p>人が電話し、工事が間に合うか判断する。</p></div>
+        </div>
+        <small>架空の相談を使った業務例です。お客様への連絡と確約は人が行います。</small>
+      </article>
+    </section>
+    <section id="9" class="wide" data-label="THE AGENT TEAM" data-title="人とAIの組織図">
+      <img src="assets/2.webp" alt="">
+      <article class="page">
+        <h2>一人の営業に、<em>チームの力</em>を。</h2>
+        <p>顧客を知る人が目標を決め、AIが役割を分担する。営業の6領域で考えた44の役割案。</p>
+        <div class="map">
+          <div class="flow">人が目標を設定・承認 <svg><use href="#arrow"/></svg> AIが作業を割り振る</div>
+          <div id="areas" aria-label="領域を選択"></div>
+          <div id="roles" aria-live="polite"></div>
+          <div class="base">HubSpot CRM <span>顧客情報と対応履歴を共有</span></div>
+        </div>
+        <small><span class="hint">領域を選ぶと役割が切り替わります。</span>製品の機能一覧ではなく、業務設計の例です。</small>
+      </article>
+    </section>
+    <section id="10" data-label="THE POTENTIAL" data-title="会える人数を試算する">
+      <img src="assets/6.webp" alt="">
+      <article class="page">
+        <h2>空いた時間を、<br><em>新しい出会い</em>に変えよう。</h2>
+        <p>営業10人が、月20日働くチームなら。</p>
+        <div class="estimate">
+          <label for="minutes">一人一日あたりの短縮時間 <b id="saved"></b></label>
+          <input id="minutes" type="range" min="0" max="120" step="5" value="30">
+          <output for="minutes" id="calls"></output>
+        </div>
+        <small>短縮時間をすべて1件30分の相談に充てた場合の試算。実績や成果の保証ではありません。</small>
+      </article>
+    </section>
+    <section id="11" data-label="THE SALES PLAY" data-title="今日の商談で変えること">
+      <img src="assets/7.webp" alt="">
+      <article class="page">
+        <h2>今日の商談は、<br><em>一通のメール</em>から始めよう。</h2>
+        <ol class="plan">
+          <li><b>聞く</b><span>「返しそびれたお問い合わせはありませんか？」</span></li>
+          <li><b>見せる</b><span>架空の一通で、受信から折り返しの登録までを実演。</span></li>
+          <li><b>決める</b><span>まず一週間。翌朝までに初回対応できた割合を一緒に測る。</span></li>
+        </ol>
+        <p>お客様が取り戻したい一件を、提案の主役にする。</p>
+      </article>
+    </section>
+    <section id="12" data-label="MAKE THE FIRST MOVE" data-title="今、一社に届ける">
+      <img src="assets/8.webp" alt="">
+      <article class="page">
+        <h2>人間に何が残るか。<br><em>今日の提案</em>で、変えられる。</h2>
+        <p>空いた時間で、誰かの席を減らすのか。<br>それとも、十一人目に会いに行くのか。</p>
+        <p class="punch">今、一社に、この一通を送ろう。</p>
+        <p id="question">もし明日、一時間空いたら、誰に会いに行きますか。<br>AIエージェントが相談メールを読み、折り返しを促す仕組みを、今週15分ほどで実演させていただけませんか。</p>
+        <div class="closing"><button class="cta" id="copy">提案文をコピー</button><a href="#cover">最初に戻る</a></div>
+      </article>
+    </section>
+  </main>
+  <nav aria-label="スライド操作">
+    <div class="progress"><span id="current">01</span><div id="track"></div><span>12</span></div>
+    <div class="controls">
+      <button id="auto" aria-label="自動再生" aria-pressed="false"><svg viewBox="0 0 18 18"><path d="M5 3l10 6-10 6Z"/></svg><span>自動再生</span></button>
+      <button class="round" id="prev" aria-label="前のスライド"><svg><use href="#short"/></svg></button>
+      <button class="round" id="next" aria-label="次のスライド"><svg><use href="#short"/></svg></button>
+    </div>
+  </nav>
+  <dialog id="contents" aria-labelledby="toc-title">
+    <div class="toc-top"><h2 id="toc-title">目次</h2><button class="round" aria-label="閉じる"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div>
+    <ol></ol>
+    <p>手すりの相談と業務の流れは架空の例であり、顧客事例や製品仕様を示すものではありません。個人の作品であり、所属先の公式見解ではありません。</p>
+  </dialog>
+  <div class="sr" aria-live="polite" id="location"></div>
+</body>
+</html>
