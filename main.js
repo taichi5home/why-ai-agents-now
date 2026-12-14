@@ -139,7 +139,9 @@ function schedule() {
     const remaining = page.scrollHeight - page.clientHeight - top;
     if (remaining > 0) {
       const scroll = Math.max(0, Math.min(1, (progress - .25) / .6));
-      page.scrollTop = top + remaining * (reduceMotion.matches ? Math.round(scroll) : scroll);
+      const steps = Math.ceil(remaining / Math.max(40, page.clientHeight - 255));
+      const position = reduceMotion.matches ? Math.round(scroll * steps) / steps : scroll;
+      page.scrollTop = top + remaining * position;
     }
     if (progress < 1) timer = requestAnimationFrame(tick);
     else if (current < last) go(current + 1);
